@@ -1,0 +1,25 @@
+git clone https://github.com/PCRE2Project/pcre2.git
+
+cd pcre2
+
+git submodule update --init
+
+cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug -DPCRE2_SUPPORT_JIT=ON -B build;
+cmake --build build/
+
+
+
+#
+# # ---------------------------------------------------------------------------------------------
+#
+#   if [ ! -f aclocal.m4 ]; then
+#     autoreconf -vfi 
+#   # aclocal
+#   fi
+#   
+#   # if [ ! -f configure ]; then
+#   #   autoconf
+#   # fi
+#   
+#   ./configure
+#   make
