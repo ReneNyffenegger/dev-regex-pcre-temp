@@ -1,0 +1,12 @@
+git clone https://github.com/pcre2project/pcre2.git pcre2-compile-with-autogen
+
+cd pcre2-compile-with-autogen
+
+#
+#  Requires /usr/bin/libtoolize
+#    ( sudo apt install -y libtool )
+#
+./autogen.sh
+
+./configure
+
